@@ -1,0 +1,10 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{--bg:250 250 252;--panel:255 255 255;--fg:20 20 28;--mut:107 107 125;--line:229 229 238}
+.dark{--bg:9 9 12;--panel:17 17 23;--fg:236 236 243;--mut:139 139 156;--line:35 35 45}
+body{background:rgb(var(--bg));color:rgb(var(--fg));font-family:'DM Sans',system-ui,sans-serif}
+button{transition:background .15s,opacity .15s}
+button:focus-visible,textarea:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #8b5cf6;outline-offset:2px}
+.typing i{display:inline-block;width:6px;height:6px;margin-right:4px;border-radius:9px;background:#8b5cf6;animation:b 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s;background:#6d7cf6}.typing i:nth-child(3){animation-delay:.3s;background:#3b82f6}
+@keyframes b{0%,60%,100%{transform:translateY(0);opacity:.4}30%{transform:translateY(-5px);opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
